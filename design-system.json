@@ -518,6 +518,70 @@
         "qr-nexxusdrako-au.png"
       ],
       "tile": "m"
+    },
+    "0RWX": {
+      "name": "0RWX",
+      "tile": "s",
+      "order": [
+        "AI-0-light.svg",
+        "AI-0-dark.svg",
+        "AI-R-light.svg",
+        "AI-R-dark.svg",
+        "AI-W-light.svg",
+        "AI-W-dark.svg",
+        "AI-X-light.svg",
+        "AI-X-dark.svg"
+      ],
+      "files": {
+        "AI-0-light.svg": {
+          "name": "AI-0-light.svg",
+          "blob": "9c69b9e1b9763d1834f9003459a5cfb8",
+          "size": 1435,
+          "type": "image/svg+xml"
+        },
+        "AI-0-dark.svg": {
+          "name": "AI-0-dark.svg",
+          "blob": "61d21e65c2f4067bfa16f2af545fa52e",
+          "size": 1421,
+          "type": "image/svg+xml"
+        },
+        "AI-R-light.svg": {
+          "name": "AI-R-light.svg",
+          "blob": "65fd21b273b72e4beb1644f0271f21ec",
+          "size": 1252,
+          "type": "image/svg+xml"
+        },
+        "AI-R-dark.svg": {
+          "name": "AI-R-dark.svg",
+          "blob": "4335eedccaada4f830be6c7f53580438",
+          "size": 1238,
+          "type": "image/svg+xml"
+        },
+        "AI-W-light.svg": {
+          "name": "AI-W-light.svg",
+          "blob": "0ccc1017773554038b053ed824fc3683",
+          "size": 940,
+          "type": "image/svg+xml"
+        },
+        "AI-W-dark.svg": {
+          "name": "AI-W-dark.svg",
+          "blob": "edc9688a93080dc9ba07c1badbe65759",
+          "size": 926,
+          "type": "image/svg+xml"
+        },
+        "AI-X-light.svg": {
+          "name": "AI-X-light.svg",
+          "blob": "a03949cf164902791af2907200f29dc6",
+          "size": 923,
+          "type": "image/svg+xml"
+        },
+        "AI-X-dark.svg": {
+          "name": "AI-X-dark.svg",
+          "blob": "4365c99faeb92f773f3829c63129c09c",
+          "size": 909,
+          "type": "image/svg+xml"
+        }
+      }
     }
   },
   "blobs": {},
@@ -536,13 +600,14 @@
     "Banners",
     "Pattern",
     "Art",
-    "QR"
+    "QR",
+    "0RWX"
   ],
   "lastChange": {
     "by": "Nexxus",
-    "at": "2026-12-01T13:00:00Z",
+    "at": "2026-12-01T12:58:00Z",
     "via": "Claude Code",
-    "note": "Rewrote docs in the brand voice, added a Voice section, removed em dashes and middle-dot separators"
+    "note": "Added the 0RWX badge group, a badge section in values.md, and the AI usage disclosure as the third footer statement"
   },
   "layout": "files",
   "libraries": [
