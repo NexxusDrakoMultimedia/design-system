@@ -29,6 +29,8 @@ How I use it:
 
 The long form goes with the **Australian Aboriginal flag**, designed in 1971 by Harold Thomas, a Luritja man.
 
+With the short form, the flag is optional. Add it when there's room for it to sit properly with its credit line, like a stream end card or the back of a merch tag. Leave it off where it would be cramped or can't be shown at all, like email signatures, social bios and video descriptions. The wording stays the same either way.
+
 - Use the official artwork, not a redraw. Keep its colours, proportions and layout exactly as they are. Don't tint it maroon or gold, and don't put a logo on it.
 - On the web, set it 48px high above the statement, with this credit line under it in 12px `ink-muted`:
   > Australian Aboriginal flag designed by Harold Thomas. Vector by Trisreed via Wikimedia Commons, copyrighted free use.
