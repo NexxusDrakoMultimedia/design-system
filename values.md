@@ -85,7 +85,7 @@ Pick the level that's honest for that project:
 
 > This project follows the [0RWX](https://0rwx.com/) framework at level **\<LEVEL\> (AI:\<0, R, W or X\>)**, which 0RWX calls \<what 0RWX calls it\>. \<One or two sentences on what the AI did, naming the model or tool, and what I did.\>
 >
-> I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
+> I'm not anti-AI, and I'm not pro-AI either. I'm pro choice: you get to decide what you're comfortable with, and this disclosure is here to help you do that. If generative AI really isn't your thing, that's fair, and this project probably isn't for you. And if you're bringing far-right politics along, this isn't the place for you either.
 
 For a ZER0 project, the sentence about the AI can just be: "No AI touched this one. It's hand made, start to finish."
 
@@ -98,7 +98,7 @@ How I use it:
 - Every project gets one, and its level gets decided before it goes public, not after someone asks.
 - Be honest about the level. When I'm unsure between two, I pick the higher one.
 - Name the tools and models that did the work (for example "Claude, by Anthropic"), and credit the people too. If a model did most of the work, the disclosure says so.
-- Don't soften the pro user choice paragraph or cut the last two lines from it.
+- Keep the pro user choice paragraph as written, including its last two lines. Don't sharpen it or cut it down.
 - If the AI use changes, update the level everywhere the disclosure appears.
 - Each level has a badge, released by 0RWX into the public domain (CC0). Use the official artwork, not a redraw, and pick the light or dark version to suit the ground.
 - Set it in `body` or `body-sm`, like the other two statements. On websites and in app footers, it goes with them, above the footer logo and copyright line.
