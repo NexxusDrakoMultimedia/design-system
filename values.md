@@ -104,10 +104,13 @@ How I use it:
 
 ### The 0RWX badge
 
-Each level has an official badge, released by 0RWX into the public domain (CC0). They're all in the 0RWX group.
+Each level has an official badge, made by Namtao Productions (the people behind 0RWX) and released into the public domain (CC0). They're all in the 0RWX group.
 
 - Use the badge for the project's level next to the long form. With the short form it's optional, like the Aboriginal flag: add it when there's room, and leave it off in bios, signatures and video descriptions.
 - Use the `-light` file (a black badge) on white, light or gold grounds, and the `-dark` file (a white badge) on black or maroon.
 - Use the official artwork, not a redraw. Don't recolour it maroon or gold, stretch it, crop it or put a logo on it.
-- On the web, set it 48px high above the statement, the same as the flags.
+- On the web, set it 48px high above the statement, the same as the flags, with this credit line under it in 12px `ink-muted`:
+  > 0RWX badge by Namtao Productions, CC0.
+- Link "0RWX" to <https://0rwx.com/>, "Namtao Productions" to <https://www.namtao.com/>, and "CC0" to the licence.
+- Wherever the badge turns up off the web, like a book copyright page, liner notes or a press kit, credit Namtao Productions by name with the same line.
 - Alt text: the badge code and what 0RWX calls the level, like "0RWX AI:X, AI made".
