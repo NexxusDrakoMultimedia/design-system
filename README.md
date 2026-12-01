@@ -4,13 +4,13 @@ Nexxus Drako Multimedia is the creative umbrella of Pyra Drake (Nexxus Drako): m
 
 - Write in first person as Nexxus ("I", "my"); address readers as "you". The umbrella is "Nexxus Drako Multimedia"; shorten to "NDM" only after first use.
 - Be warm, direct and identity-forward. Real copy from nexxusdrako.au sets the tone:
-  - "Creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, game developer, and graphic designer."
-  - "She/her, they/them. Transfem, nonbinary, autistic, plural, and proudly queer in most directions."
+  - "Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer."
+  - "She/her, they/them, fae/faer. Transfem, nonbinary, autistic, plural, and proudly queer in most directions."
   - "My Twitch, Youtube, and Discord server are all part of the Nexxus Drako Multimedia umbrella."
 - Nexxus is a dragon. Describe her as a "cryptid", never a "gremlin".
 - Use Australian English spelling (colour, organise).
 - Set display lines in uppercase; keep running text in sentence case. No emoji as decoration.
-- Every public-facing surface carries the Acknowledgement of Country (stolen Jagera and Turrbal land, sovereignty never ceded) and NDM's queer-by-design statement, with the Intersex-Inclusive Progress Pride flag as the only pride flag. The required wording and rules are in the Values and statements section.
+- Every public-facing surface carries the Acknowledgement of Country (stolen Jagera and Turrbal land, sovereignty never ceded, with the Australian Aboriginal flag) and NDM's queer-by-design statement, with the Intersex-Inclusive Progress Pride flag as the only pride flag. That includes game and app sites such as kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. The required wording and rules are in the Values and statements section.
 
 ## Colour
 
@@ -28,7 +28,8 @@ Nexxus Drako Multimedia is the creative umbrella of Pyra Drake (Nexxus Drako): m
 - Where HK Modular isn't licensed (web, code, other tools), use **Orbitron** from Google Fonts as the substitute; the `display` stack falls back to it automatically.
 - Set body text (`body`, `body-sm`, `label`) in **Exo 2** (Google Fonts, also in Canva). Load it alongside Orbitron: `https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@400;700&display=swap`.
 - Display styles are uppercase with slight tracking; never set long passages in the display face.
-- Exception: nexxusdrako.au is built on VentraIP's VIPsites builder, which can't load Orbitron or Exo 2. There, set both headings and body text in **Play** (Google Fonts). Keep every other rule: headings in `accent`, uppercase where the display styles are, and the same colours and contrast. Use Play only where a platform blocks the brand fonts.
+- nexxusdrako.au is now a hand-built site on these tokens and loads Orbitron and Exo 2 like everything else; it no longer uses Play.
+- Exception: on a site builder that can't load Orbitron or Exo 2, set both headings and body text in **Play** (Google Fonts). Keep every other rule: headings in `accent`, uppercase where the display styles are, and the same colours and contrast. Use Play only where a platform blocks the brand fonts.
 
 ## Spacing, radii, layout
 
@@ -49,12 +50,13 @@ Three lockups share one structure — the avatar ring on the left, the name in H
 
 ## Imagery
 
-- Nexxus's character art is the only mascot imagery. Use the full-colour render inside the ring; use `nexxus-mono-art.png` (black-and-white manga treatment) for print, stickers and one-colour contexts.
+- Nexxus's character art is the only mascot imagery. Use the full-colour render inside the ring; use `nexxus-render-lowpoly.png` (full-colour render on the low-poly pattern) for square profile and social images where the ring would be too small; use `nexxus-mono-art.png` (black-and-white manga treatment) for print, stickers and one-colour contexts.
+- The branded QR code (QR group) points to https://nexxusdrako.au: maroon dots on gold with Nexxus in a maroon circle at the centre. Use it on business cards, posters, stream end cards and merch tags. Print it at 2cm or wider, keep a gold quiet zone round it, and never recolour, redraw or crop it. Test-scan every print proof with a phone.
 - The low-poly gold pattern (Pattern group) is the one background texture: full-bleed behind social graphics, stream scenes and thumbnails. Text never sits directly on it; put text on a solid `maroon` or `gold` panel above it.
 
 ## Iconography
 
-- Use the brand icon set (Icons group, `Icon` component): 27 line icons on a 24px grid, 2px round strokes, no fills.
+- Use the brand icon set (Icons group, `Icon` component): 49 line icons on a 24px grid, 2px round strokes, no fills.
 - Draw icons in the surrounding text colour (`ink`, `accent` or a status token), at 3:1 or better against the ground. Pair an icon with a word unless it has an accessible label.
 - Never use emoji as icons. For platform links use each platform's official mark, not a redrawn one.
 
