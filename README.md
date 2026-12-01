@@ -1,73 +1,90 @@
-Nexxus Drako Multimedia is the creative umbrella of Pyra Drake (Nexxus Drako): music, novels, game development, streaming and graphic design out of Brisbane. The identity is two colours — maroon and gold — a modular display face, and Nexxus herself inside a gold ring.
+Nexxus Drako Multimedia is my creative umbrella: music, novels, games, streaming and graphic design, all made in Brisbane. It's part brand, part archive, part game studio and part creative playground, and this design system is what makes it all look like it belongs together.
 
-## Content fundamentals
+The whole look comes down to a few things: two colours (maroon and gold), a modular display face, and Nexxus herself inside a gold ring.
 
-- Write in first person as Nexxus ("I", "my"); address readers as "you". The umbrella is "Nexxus Drako Multimedia"; shorten to "NDM" only after first use.
-- Be warm, direct and identity-forward. Real copy from nexxusdrako.au sets the tone:
-  - "Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer."
-  - "She/her, they/them, fae/faer. Transfem, nonbinary, autistic, plural, and proudly queer in most directions."
-  - "My Twitch, Youtube, and Discord server are all part of the Nexxus Drako Multimedia umbrella."
-- Nexxus is a dragon. Describe her as a "cryptid", never a "gremlin".
-- Use Australian English spelling (colour, organise).
-- Set display lines in uppercase; keep running text in sentence case. No emoji as decoration.
-- Every public-facing surface carries the Acknowledgement of Country (stolen Jagera and Turrbal land, sovereignty never ceded, with the Australian Aboriginal flag) and NDM's queer-by-design statement, with the Intersex-Inclusive Progress Pride flag as the only pride flag. That includes game and app sites such as kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. The required wording and rules are in the Values and statements section.
+## Voice
+
+This is how Nexxus Drako Multimedia sounds, wherever the words end up.
+
+- **First person, warm and direct.** I write as myself, Pyra, using "I" and "my", and talk to you as "you". I'm a plural system, so "we" is fine when it's all of us speaking. Spell out "Nexxus Drako Multimedia" the first time, then "NDM" is fine.
+- **Honest about who I am.** Identity sits right up front, said plainly and proudly. No hedging, no apologising.
+- **A bit playful, never try-hard.** Weird little ideas, creative chaos but with a plan, a suspicious number of projects. A wink is good; a joke on every line is too much.
+- **Plain words, short sentences.** Say what the thing is and what it does. Skip marketing fluff and corporate filler.
+- **Credit people.** Name collaborators, flag designers and tools, including AI. If a model did a lot of the work, I'll say so rather than take the credit.
+- **Australian spelling** (colour, organise, licence). Give times in AEST.
+- **No em dashes, and no `·` separators.** Use a full stop, a comma, a colon or brackets instead. For lists of short items, write them out ("music, games and art") or use real list markup. Both are deprecated, so clean them out of older copy when you're in there.
+
+Real copy that sets the tone:
+
+- "Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer."
+- "She/her, they/them, fae/faer. Transfem, nonbinary, autistic, plural, and proudly queer in most directions."
+- "I make things because I love making things."
+- "This is where the weird little sparks become worlds, games, music, and stories."
+
+A few more house rules:
+
+- Nexxus is a dragon. If you need a cheeky word for her, she's a "cryptid", not a "gremlin".
+- Display lines go in uppercase, running text in sentence case. Leave decorative emoji out of brand work.
+- Anything public carries the Acknowledgement of Country and the Queer by design statement, with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. The exact wording and how to lay it out are in `values.md`.
 
 ## Colour
 
-- The brand is `maroon` and `gold`. Pair them with each other or with black/white only; add no third brand hue.
-- Dark is the primary theme: `surface` is black, `ink` is white, headings in `accent` (gold).
-- Use `surface-brand` (maroon) for banners, headers and hero bands; set display text on it in `on-brand` (gold) and body text in white.
-- On a gold fill (primary button, highlight chip) put text and icons in `on-gold` (maroon).
-- Never set gold text on white or on the light `surface` — it fails at 1.4:1. On light grounds, headings use `accent`, which is maroon there.
-- Status colours are colour-blind safe: `success` is blue, not green; `warning` is orange; `danger` is red. Every status also carries a word or icon — never colour alone.
-- Draw borders and dividers in `line`; draw the focus ring as a solid 2px `focus` outline with a 2px offset (gold on dark and on maroon, maroon on light).
+- The brand is `maroon` and `gold`. Pair them with each other, or with black and white. There's no third brand colour.
+- Dark is home: a black `surface`, white `ink`, and headings in `accent` (gold).
+- Use `surface-brand` (maroon) for banners, headers and hero bands. Display text on maroon goes in `on-brand` (gold), body text in white.
+- On a gold fill, like a primary button or a highlight chip, text and icons go in `on-gold` (maroon).
+- Gold text on white, or on the light `surface`, only reaches 1.4:1, so please don't. On light grounds, `accent` turns maroon for headings.
+- The status colours are safe for colour-blind folks: `success` is blue rather than green, `warning` is orange, and `danger` is red. A status always comes with a word or an icon too, so colour never does the job alone.
+- Borders and dividers use `line`. The focus ring is a solid 2px `focus` outline with a 2px offset: gold on dark and on maroon, maroon on light.
 
 ## Typography
 
-- The display face is **HK Modular**, licensed through Canva. Use it in Canva work for every `display-xl`, `display-l` and `heading` line.
-- Where HK Modular isn't licensed (web, code, other tools), use **Orbitron** from Google Fonts as the substitute; the `display` stack falls back to it automatically.
-- Set body text (`body`, `body-sm`, `label`) in **Exo 2** (Google Fonts, also in Canva). Load it alongside Orbitron: `https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@400;700&display=swap`.
-- Display styles are uppercase with slight tracking; never set long passages in the display face.
-- nexxusdrako.au is now a hand-built site on these tokens and loads Orbitron and Exo 2 like everything else; it no longer uses Play.
-- Exception: on a site builder that can't load Orbitron or Exo 2, set both headings and body text in **Play** (Google Fonts). Keep every other rule: headings in `accent`, uppercase where the display styles are, and the same colours and contrast. Use Play only where a platform blocks the brand fonts.
+- The display face is **HK Modular**, which I get through Canva. In Canva, use it for every `display-xl`, `display-l` and `heading` line.
+- Anywhere HK Modular isn't licensed (the web, code, other tools), **Orbitron** from Google Fonts steps in. The `display` stack falls back to it by itself.
+- Body text (`body`, `body-sm`, `label`) is **Exo 2**, which is on Google Fonts and in Canva. Load it together with Orbitron: `https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@400;700&display=swap`.
+- The display styles are uppercase with a little extra letter spacing. Keep long passages out of the display face; it's for shouting, not reading.
+- nexxusdrako.au is hand-built on these tokens now, so it loads Orbitron and Exo 2 like everything else and doesn't use Play any more.
+- If you're ever stuck on a site builder that can't load Orbitron or Exo 2, set headings and body text in **Play** (Google Fonts). Everything else stays the same: headings in `accent`, uppercase where the display styles are, and the same colours and contrast. Play is only for platforms that block the brand fonts.
 
 ## Spacing, radii, layout
 
-- Space on a 4/8 rhythm: `space-2` inside controls, `space-4` card padding, `space-6` between sections, `space-10` around logos.
-- Round buttons and cards at `radius-md`, tags and inputs at `radius-sm`; anything circular uses `radius-full`, like the avatar ring.
-- Flat colour fields, no gradients or drop shadows: the logos are solid maroon, gold and black. The low-poly pattern is the only texture.
+- Spacing runs on a 4/8 rhythm: `space-2` inside controls, `space-4` for card padding, `space-6` between sections and `space-10` around logos.
+- Buttons and cards get `radius-md`, tags and inputs get `radius-sm`, and anything round, like the avatar ring, gets `radius-full`.
+- Keep colour flat, with no gradients or drop shadows, just like the logos (solid maroon, gold and black). The low-poly pattern is the only texture.
 
 ## Logos
 
-Three lockups share one structure — the avatar ring on the left, the name in HK Modular on the right — each in a maroon-ink and a gold-ink version. See the Logos group.
+There are three lockups, all built the same way: the avatar ring on the left and the name in HK Modular on the right. Each one comes in a maroon-ink and a gold-ink version, all in the Logos group.
 
-- **Nexxus Drako Multimedia** (`ndm-*`): the umbrella; use for business, publishing, music licensing and anything company-wide.
-- **Nexxus Drako Gaming** (`ndg-*`): streaming, Twitch, YouTube gaming and sim-racing work.
-- **Nexxus Drako** (`nexxus-drako-*`): the personal brand.
-- Use the maroon-ink files on white or light grounds; use the gold-ink files on black or maroon. Never place a maroon-ink logo on maroon or a gold-ink logo on white.
-- Keep `space-10` of clear space around any lockup. Don't recolour, stretch, re-type the wordmark, or crop the ring.
-- The avatar ring alone (Avatar group) is the profile picture and favicon-scale mark.
+- **Nexxus Drako Multimedia** (`ndm-*`) is the umbrella. Use it for business, publishing, music licensing and anything studio-wide.
+- **Nexxus Drako Gaming** (`ndg-*`) is for streaming, Twitch, YouTube gaming and sim racing.
+- **Nexxus Drako** (`nexxus-drako-*`) is the personal brand.
+- Maroon-ink files go on white or light grounds; gold-ink files go on black or maroon. A maroon logo on maroon, or a gold one on white, just vanishes.
+- Give a lockup `space-10` of breathing room. Don't recolour it, stretch it, retype the wordmark or crop the ring.
+- The avatar ring on its own (Avatar group) is the profile picture and the favicon-sized mark.
 
 ## Imagery
 
-- Nexxus's character art is the only mascot imagery. Use the full-colour render inside the ring; use `nexxus-render-lowpoly.png` (full-colour render on the low-poly pattern) for square profile and social images where the ring would be too small; use `nexxus-mono-art.png` (black-and-white manga treatment) for print, stickers and one-colour contexts.
-- The branded QR code (QR group) points to https://nexxusdrako.au: maroon dots on gold with Nexxus in a maroon circle at the centre. Use it on business cards, posters, stream end cards and merch tags. Print it at 2cm or wider, keep a gold quiet zone round it, and never recolour, redraw or crop it. Test-scan every print proof with a phone.
-- The low-poly gold pattern (Pattern group) is the one background texture: full-bleed behind social graphics, stream scenes and thumbnails. Text never sits directly on it; put text on a solid `maroon` or `gold` panel above it.
+- Nexxus's character art is the only mascot imagery.
+  - Most of the time, use the full-colour render inside the ring.
+  - For square profile and social images where the ring would be too small, use `nexxus-render-lowpoly.png` (the full-colour render over the low-poly pattern).
+  - For print, stickers and one-colour jobs, use `nexxus-mono-art.png` (the black-and-white manga version).
+- The branded QR code (QR group) goes to https://nexxusdrako.au: maroon dots on gold, with Nexxus in a maroon circle in the middle. It's made for business cards, posters, stream end cards and merch tags. Print it at least 2cm wide, leave a gold border around it, and don't recolour, redraw or crop it. Scan every print proof with a phone before it goes off.
+- The low-poly gold pattern (Pattern group) is the one background texture. Run it full-bleed behind social graphics, stream scenes and thumbnails. Text doesn't go straight onto it: drop a solid `maroon` or `gold` panel on top and set the text on that.
 
 ## Iconography
 
-- Use the brand icon set (Icons group, `Icon` component): 49 line icons on a 24px grid, 2px round strokes, no fills.
-- Draw icons in the surrounding text colour (`ink`, `accent` or a status token), at 3:1 or better against the ground. Pair an icon with a word unless it has an accessible label.
-- Never use emoji as icons. For platform links use each platform's official mark, not a redrawn one.
+- Use the brand icon set (the Icons group, or the `Icon` component): 49 line icons on a 24px grid, with 2px round strokes and no fills.
+- Draw icons in the colour of the text around them (`ink`, `accent` or a status token), at 3:1 or better against the ground. Put a word next to an icon unless it has an accessible label.
+- No emoji standing in for icons. For platform links, use the platform's official mark rather than a redrawn one.
 
 ## Components
 
-React components live in `window.NexxusDrako` (load React 18, then `components/bundle.css` and `components/bundle.js`). Each component's README says what to pass it.
+The React components live in `window.NexxusDrako`. Load React 18, then `components/bundle.css` and `components/bundle.js`. Each component has its own README saying what to pass it.
 
-- **Actions:** `Button` (`primary` gold fill once per view, `secondary` outline, `ghost`).
+- **Actions:** `Button` (`primary` is the gold fill and shows up once per view, `secondary` is an outline, and there's `ghost`).
 - **Content:** `SectionHeading`, `ProjectCard`, `Tag`.
-- **Status:** `StatusBadge` and `Alert` (always icon + word + colour), `LiveBadge` (maroon/gold, only while actually live).
-- **Identity:** `Avatar` (pass the `avatar-ring.png` asset).
-- **Identity:** `Icon` (the brand icon set, drawn in `currentColor`).
-- **Streaming:** `TwitchPanel` (320px panel for the Twitch About section), `LowerThird` (maroon/gold overlay), `StreamScreen` (1920×1080 starting / BRB / ending / offline scenes), `StreamAlert` (follow, sub, raid and tip pop-ups). Overlays are theme-independent.
-- Load Exo 2 and Orbitron from Google Fonts (link above) wherever the components run.
+- **Status:** `StatusBadge` and `Alert` (always an icon, a word and a colour together), and `LiveBadge` (maroon and gold, only while I'm actually live).
+- **Identity:** `Avatar` (pass it the `avatar-ring.png` asset) and `Icon` (the brand icon set, drawn in `currentColor`).
+- **Streaming:** `TwitchPanel` (a 320px panel for the Twitch About section), `LowerThird` (a maroon and gold overlay), `StreamScreen` (1920×1080 starting, BRB, ending and offline scenes) and `StreamAlert` (follow, sub, raid and tip pop-ups). The overlays look the same in either theme.
+- Wherever the components run, load Exo 2 and Orbitron from Google Fonts with the link above.
