@@ -111,6 +111,6 @@ Each level has an official badge, made by Namtao Productions (the people behind 
 - Use the official artwork, not a redraw. Don't recolour it maroon or gold, stretch it, crop it or put a logo on it.
 - On the web, set it 48px high above the statement, the same as the flags, with this credit line under it in 12px `ink-muted`:
   > 0RWX badge by Namtao Productions, CC0.
-- Link "0RWX" to <https://0rwx.com/> and "CC0" to the licence.
+- Link "0RWX" to <https://0rwx.com/>, "Namtao Productions" to <https://www.namtao.com/>, and "CC0" to the licence.
 - Wherever the badge turns up off the web, like a book copyright page, liner notes or a press kit, credit Namtao Productions by name with the same line.
 - Alt text: the badge code and what 0RWX calls the level, like "0RWX AI:X, AI made".
