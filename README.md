@@ -91,8 +91,8 @@ The React components live in `window.NexxusDrako`. Load React 18, then `componen
 
 ## AI usage disclosure
 
-This project follows the [0RWX](https://0rwx.com/) framework at level **WRITE (AI:W)**, which 0RWX calls AI collaboration: the AI had read and write access, and I can still read, check and fix every bit of what it made.
+This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE (AI:X)**, which 0RWX calls AI made. Claude (by Anthropic) did most of the making here: the tokens, the components, the docs and the sync from my live sites. My job was to curate it.
 
-I'm Pyra Drake, and this is my design system. I built it and I make the calls on how NDM looks and sounds. Claude (by Anthropic) helped rewrite the docs in the brand voice and synced the values, fonts, icons and imagery from my live sites. Every change Claude made came in as a pull request that I read and merged myself.
+I'm Pyra Drake, and this is my brand. I set the direction, chose the colours, fonts, logos and values, and decided what goes in and what gets thrown out. The heavy lifting was Claude's, though, and I'd rather say so than take the credit for it.
 
 I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
