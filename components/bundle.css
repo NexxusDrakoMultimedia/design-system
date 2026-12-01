@@ -1,4 +1,4 @@
-/* Nexxus Drako Multimedia — component styles. All values come from tokens.css. */
+/* Nexxus Drako Multimedia: component styles. All values come from tokens.css. */
 .nd-icon { flex: none; display: block; }
 
 /* Button */
@@ -54,7 +54,7 @@
 .nd-card-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .nd-card-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--radius-sm); }
 
-/* TwitchPanel — 320px, Twitch's panel width */
+/* TwitchPanel: 320px, Twitch's panel width */
 .nd-panel { width: 320px; box-sizing: border-box; border-radius: var(--radius-md); overflow: hidden; border: 1px solid var(--line); font-family: var(--font-sans); background: var(--surface); }
 .nd-panel-head { background: var(--surface-brand); padding: var(--space-4); }
 .nd-panel-title { margin: 0; font-family: var(--font-display); font-size: 24px; line-height: 30px; font-weight: 400; letter-spacing: 0.03em; text-transform: uppercase; color: var(--on-brand); }
@@ -62,14 +62,14 @@
 .nd-panel-body p { margin: 0 0 var(--space-2); } .nd-panel-body p:last-child { margin-bottom: 0; }
 .nd-panel-body a { color: var(--accent); }
 
-/* LowerThird — stream overlay, theme-independent (maroon + gold only) */
+/* LowerThird: stream overlay, theme-independent (maroon + gold only) */
 .nd-lower { display: inline-flex; align-items: center; gap: var(--space-4); }
 .nd-lower-avatar { width: 96px; height: 96px; border-radius: var(--radius-full); display: block; }
 .nd-lower-text { display: grid; justify-items: start; }
 .nd-lower-name { background: var(--maroon); color: var(--gold); font-family: var(--font-display); font-size: 40px; line-height: 44px; letter-spacing: 0.02em; text-transform: uppercase; padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
 .nd-lower-sub { background: var(--gold); color: var(--maroon); font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: var(--space-1) var(--space-4); border-radius: 0 0 var(--radius-sm) var(--radius-sm); }
 
-/* StreamScreen — full 1920×1080 frame for OBS; theme-independent */
+/* StreamScreen: full 1920×1080 frame for OBS; theme-independent */
 .nd-screen { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--maroon); font-family: var(--font-sans); }
 .nd-screen-rings { position: absolute; right: 0; top: 0; }
 .nd-screen-rings circle { fill: none; stroke: var(--gold); stroke-width: 40px; }
@@ -79,7 +79,7 @@
 .nd-screen-sub { margin-top: 40px; font-size: 40px; line-height: 52px; color: #ffffff; }
 .nd-screen-detail { margin-top: 24px; font-size: 32px; line-height: 40px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); }
 
-/* StreamAlert — follow / sub / raid / tip pop-up; theme-independent */
+/* StreamAlert: follow / sub / raid / tip pop-up; theme-independent */
 .nd-salert { display: inline-grid; justify-items: center; min-width: 360px; font-family: var(--font-sans); text-align: center; }
 .nd-salert-label { display: inline-flex; align-items: center; gap: var(--space-2); background: var(--maroon); color: var(--gold); font-size: 14px; line-height: 20px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: var(--space-2) var(--space-4); border-radius: var(--radius-md) var(--radius-md) 0 0; }
 .nd-salert-name { align-self: stretch; background: var(--gold); color: var(--maroon); font-family: var(--font-display); font-size: 40px; line-height: 44px; letter-spacing: 0.02em; text-transform: uppercase; padding: var(--space-4) var(--space-6); border-radius: var(--radius-md); }

@@ -2,7 +2,7 @@
 
 In-game UI themes that carry the brand into the games Nexxus plays and streams. Each one maps the brand tokens onto the slots the game gives you.
 
-## EVE Online — Drakonikan
+## EVE Online: Drakonikan
 
 Named for Nexxus's pilot, Drakonikan, and for the community, who call themselves Drakonikans.
 

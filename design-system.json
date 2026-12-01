@@ -540,9 +540,9 @@
   ],
   "lastChange": {
     "by": "Nexxus",
-    "at": "2026-12-01T12:00:00Z",
+    "at": "2026-12-01T13:00:00Z",
     "via": "Claude Code",
-    "note": "Synced Acknowledgement of Country, identity copy, fonts and 49-icon set from nexxusdrako.au and project sites; added full-colour low-poly render and branded QR code"
+    "note": "Rewrote docs in the brand voice, added a Voice section, removed em dashes and middle-dot separators"
   },
   "layout": "files",
   "libraries": [
