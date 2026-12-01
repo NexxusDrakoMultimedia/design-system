@@ -36,6 +36,7 @@ With the short form, the flag is optional. Add it when there's room for it to si
   > Australian Aboriginal flag designed by Harold Thomas. Vector by Trisreed via Wikimedia Commons, copyrighted free use.
 - Link "Harold Thomas" to the Wikipedia article about Harold Thomas, and "Wikimedia Commons" to the file page: <https://commons.wikimedia.org/wiki/File:Australian_Aboriginal_Flag.svg>.
 - Alt text: "Australian Aboriginal flag".
+- Give it a 1px `line` edge, drawn as an outline so the artwork keeps its size. On the web that's the `nd-flag` class in `components/bundle.css`. The black half disappears into a dark ground without it, and `line` switches with the theme, so the edge shows on black and on white.
 
 ## Queer by design
 
@@ -60,6 +61,7 @@ Whenever Nexxus Drako Multimedia flies a pride flag, it's the **Intersex-Inclusi
 - Use the official artwork, not a redraw. Keep its colours, proportions and order exactly as they are. Don't tint it maroon or gold, crop the chevron or put a logo on it.
 - Give it clear space and its own ground, the way you would a logo. It can sit next to an NDM lockup, just not inside one.
 - Alt text: "Intersex-Inclusive Progress Pride flag".
+- Give it the same 1px `line` edge as the Aboriginal flag (the `nd-flag` class on the web). The white stripe disappears into a light ground without it, and the black stripe into a dark one.
 - On the web, set it 48px high above the statement, with this credit line under it in 12px `ink-muted`:
   > Intersex-Inclusive Progress Pride flag designed by Valentino Vecchietti. Vector by Nikki via Wikimedia Commons, CC0.
 - Link "Valentino Vecchietti" to the Wikipedia article about Valentino Vecchietti, "Wikimedia Commons" to <https://commons.wikimedia.org/wiki/File:Intersex-inclusive_pride_flag.svg>, and "CC0" to the licence.
