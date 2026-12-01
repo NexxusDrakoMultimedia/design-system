@@ -23,7 +23,7 @@ How I use it:
 - This is an Acknowledgement, not a Welcome to Country. Only Traditional Owners give a Welcome.
 - If the work was made or recorded on other Country, name that Country instead, or as well. Healesville and the Yarra Valley are Wurundjeri Woi-wurrung land, and Albury is Wiradjuri land.
 - Set it in `body` or `body-sm` on a solid ground, never over the low-poly pattern, and keep it out of the display face.
-- On websites and in app footers, put the two statements side by side (stacked on small screens) under the `heading` titles "Acknowledgement of Country" and "Queer by design", above the footer logo and copyright line.
+- On websites and in app footers, put the three statements side by side (stacked on small screens) under the `heading` titles "Acknowledgement of Country", "Queer by design" and "AI usage disclosure", in that order, above the footer logo and copyright line.
 
 ### The Aboriginal flag
 
@@ -100,5 +100,14 @@ How I use it:
 - Name the tools and models that did the work (for example "Claude, by Anthropic"), and credit the people too. If a model did most of the work, the disclosure says so.
 - Keep the pro user choice paragraph as written, including its last two lines. Don't sharpen it or cut it down.
 - If the AI use changes, update the level everywhere the disclosure appears.
-- Each level has a badge, released by 0RWX into the public domain (CC0). Use the official artwork, not a redraw, and pick the light or dark version to suit the ground.
-- Set it in `body` or `body-sm`, like the other two statements. On websites and in app footers, it goes with them, above the footer logo and copyright line.
+- Set it in `body` or `body-sm`, like the other two statements. In website and app footers, it's the third column, under the `heading` title "AI usage disclosure" (see the footer rule in the Acknowledgement section).
+
+### The 0RWX badge
+
+Each level has an official badge, released by 0RWX into the public domain (CC0). They're all in the 0RWX group.
+
+- Use the badge for the project's level next to the long form. With the short form it's optional, like the Aboriginal flag: add it when there's room, and leave it off in bios, signatures and video descriptions.
+- Use the `-light` file (a black badge) on white, light or gold grounds, and the `-dark` file (a white badge) on black or maroon.
+- Use the official artwork, not a redraw. Don't recolour it maroon or gold, stretch it, crop it or put a logo on it.
+- On the web, set it 48px high above the statement, the same as the flags.
+- Alt text: the badge code and what 0RWX calls the level, like "0RWX AI:X, AI made".
