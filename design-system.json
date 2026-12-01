@@ -8,10 +8,17 @@
           "name": "nexxus-mono-art.png",
           "size": 48604,
           "type": "image/png"
+        },
+        "nexxus-render-lowpoly.png": {
+          "name": "nexxus-render-lowpoly.png",
+          "blob": "0ea5cfbf64fd12012d263528d1f687fb",
+          "size": 713410,
+          "type": "image/png"
         }
       },
       "name": "Art",
       "order": [
+        "nexxus-render-lowpoly.png",
         "nexxus-mono-art.png"
       ],
       "tile": "m"
@@ -145,6 +152,7 @@
         "star.svg",
         "link.svg",
         "external.svg",
+        "phone.svg",
         "mail.svg",
         "download.svg",
         "search.svg",
@@ -154,7 +162,28 @@
         "check.svg",
         "info.svg",
         "warning.svg",
-        "error.svg"
+        "error.svg",
+        "camera.svg",
+        "image.svg",
+        "video.svg",
+        "headphones.svg",
+        "tv.svg",
+        "trophy.svg",
+        "globe.svg",
+        "home.svg",
+        "user.svg",
+        "shopping-bag.svg",
+        "share.svg",
+        "bell.svg",
+        "plus.svg",
+        "minus.svg",
+        "chevron-down.svg",
+        "chevron-up.svg",
+        "chevron-left.svg",
+        "chevron-right.svg",
+        "arrow-left.svg",
+        "sun.svg",
+        "moon.svg"
       ],
       "files": {
         "play.svg": {
@@ -318,6 +347,138 @@
           "blob": "16623b4d30d8c310c1c078ef033f3122",
           "size": 261,
           "type": "image/svg+xml"
+        },
+        "phone.svg": {
+          "name": "phone.svg",
+          "blob": "8ed104aadb442547a87242b7b9114caf",
+          "size": 441,
+          "type": "image/svg+xml"
+        },
+        "camera.svg": {
+          "name": "camera.svg",
+          "blob": "dd17ea3cca81d16b036211eab10fa483",
+          "size": 274,
+          "type": "image/svg+xml"
+        },
+        "image.svg": {
+          "name": "image.svg",
+          "blob": "ec2b98525e08c75b1c861c6b834019cf",
+          "size": 263,
+          "type": "image/svg+xml"
+        },
+        "video.svg": {
+          "name": "video.svg",
+          "blob": "955eb699fd9366c06f1c07dcb3bd98bc",
+          "size": 238,
+          "type": "image/svg+xml"
+        },
+        "headphones.svg": {
+          "name": "headphones.svg",
+          "blob": "39b784d038dfe608af685ec49690f946",
+          "size": 298,
+          "type": "image/svg+xml"
+        },
+        "tv.svg": {
+          "name": "tv.svg",
+          "blob": "3e9634e52a7efd494fa4d60a1745d218",
+          "size": 232,
+          "type": "image/svg+xml"
+        },
+        "trophy.svg": {
+          "name": "trophy.svg",
+          "blob": "877d7450f57a1e642b529caada31e4b1",
+          "size": 302,
+          "type": "image/svg+xml"
+        },
+        "globe.svg": {
+          "name": "globe.svg",
+          "blob": "468921d71ca8455dfdb0e45e4f714d78",
+          "size": 339,
+          "type": "image/svg+xml"
+        },
+        "home.svg": {
+          "name": "home.svg",
+          "blob": "3280b0d7347dcc9ee0afaeae79f76c09",
+          "size": 259,
+          "type": "image/svg+xml"
+        },
+        "user.svg": {
+          "name": "user.svg",
+          "blob": "043290e694fa17279ad7adb31b23ab0d",
+          "size": 261,
+          "type": "image/svg+xml"
+        },
+        "shopping-bag.svg": {
+          "name": "shopping-bag.svg",
+          "blob": "6aa45972c322b96a6e46db3c880c36b1",
+          "size": 245,
+          "type": "image/svg+xml"
+        },
+        "share.svg": {
+          "name": "share.svg",
+          "blob": "a2f18380b582d6c424a68664188a86a0",
+          "size": 340,
+          "type": "image/svg+xml"
+        },
+        "bell.svg": {
+          "name": "bell.svg",
+          "blob": "f30eed1aad17404dc4416924263b950d",
+          "size": 247,
+          "type": "image/svg+xml"
+        },
+        "plus.svg": {
+          "name": "plus.svg",
+          "blob": "21f08c5af1b6af8901c7565572a09ff7",
+          "size": 211,
+          "type": "image/svg+xml"
+        },
+        "minus.svg": {
+          "name": "minus.svg",
+          "blob": "220016c1f6c580d91fecc9af64bf7edb",
+          "size": 203,
+          "type": "image/svg+xml"
+        },
+        "chevron-down.svg": {
+          "name": "chevron-down.svg",
+          "blob": "74ae353dcf4a411daa52167c2c7b86ce",
+          "size": 207,
+          "type": "image/svg+xml"
+        },
+        "chevron-up.svg": {
+          "name": "chevron-up.svg",
+          "blob": "634f96fbd196ee0b3a83542cb69e4b6f",
+          "size": 208,
+          "type": "image/svg+xml"
+        },
+        "chevron-left.svg": {
+          "name": "chevron-left.svg",
+          "blob": "c2a2764d95c9be6bfea43ee1b7e04fa3",
+          "size": 209,
+          "type": "image/svg+xml"
+        },
+        "chevron-right.svg": {
+          "name": "chevron-right.svg",
+          "blob": "3d758e94b2577dd55937d96aeb359cbf",
+          "size": 207,
+          "type": "image/svg+xml"
+        },
+        "arrow-left.svg": {
+          "name": "arrow-left.svg",
+          "blob": "e730ea7a1cf43ef4301ba54b0b7ea021",
+          "size": 229,
+          "type": "image/svg+xml"
+        },
+        "sun.svg": {
+          "name": "sun.svg",
+          "blob": "23e8f66b36b84fa5fa0b2a9e84178b29",
+          "size": 339,
+          "type": "image/svg+xml"
+        },
+        "moon.svg": {
+          "name": "moon.svg",
+          "blob": "1f23823781f5f06399a67dcd08aa48bd",
+          "size": 238,
+          "type": "image/svg+xml"
         }
       }
     },
@@ -342,6 +503,21 @@
           "type": "image/svg+xml"
         }
       }
+    },
+    "QR": {
+      "files": {
+        "qr-nexxusdrako-au.png": {
+          "name": "qr-nexxusdrako-au.png",
+          "blob": "e168a496f7efc36de9588a2eb9da3352",
+          "size": 381569,
+          "type": "image/png"
+        }
+      },
+      "name": "QR",
+      "order": [
+        "qr-nexxusdrako-au.png"
+      ],
+      "tile": "m"
     }
   },
   "blobs": {},
@@ -359,13 +535,14 @@
     "Avatar",
     "Banners",
     "Pattern",
-    "Art"
+    "Art",
+    "QR"
   ],
   "lastChange": {
     "by": "Nexxus",
-    "at": "2026-10-20T17:36:33Z",
-    "via": "Cowork",
-    "note": "Added Game themes section with the Drakonikan EVE Online theme"
+    "at": "2026-12-01T12:00:00Z",
+    "via": "Claude Code",
+    "note": "Synced Acknowledgement of Country, identity copy, fonts and 49-icon set from nexxusdrako.au and project sites; added full-colour low-poly render and branded QR code"
   },
   "layout": "files",
   "libraries": [

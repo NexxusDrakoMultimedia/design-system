@@ -20,7 +20,7 @@ export interface TwitchPanelProps { title: React.ReactNode; children?: React.Rea
 export declare function TwitchPanel(props: TwitchPanelProps): React.ReactElement;
 export interface LowerThirdProps { name: React.ReactNode; subtitle?: React.ReactNode; avatar?: string; className?: string }
 export declare function LowerThird(props: LowerThirdProps): React.ReactElement;
-export type IconName = 'play' | 'music' | 'book' | 'gamepad' | 'steering-wheel' | 'flag' | 'mic' | 'radio' | 'pen' | 'code' | 'calendar' | 'clock' | 'users' | 'heart' | 'star' | 'link' | 'external' | 'mail' | 'download' | 'search' | 'menu' | 'close' | 'arrow-right' | 'check' | 'info' | 'warning' | 'error';
+export type IconName = 'play' | 'music' | 'book' | 'gamepad' | 'steering-wheel' | 'flag' | 'mic' | 'radio' | 'pen' | 'code' | 'calendar' | 'clock' | 'users' | 'heart' | 'star' | 'link' | 'external' | 'phone' | 'mail' | 'download' | 'search' | 'menu' | 'close' | 'arrow-right' | 'check' | 'info' | 'warning' | 'error' | 'camera' | 'image' | 'video' | 'headphones' | 'tv' | 'trophy' | 'globe' | 'home' | 'user' | 'shopping-bag' | 'share' | 'bell' | 'plus' | 'minus' | 'chevron-down' | 'chevron-up' | 'chevron-left' | 'chevron-right' | 'arrow-left' | 'sun' | 'moon';
 export interface IconProps { name: IconName; size?: number; label?: string; className?: string }
 export declare function Icon(props: IconProps): React.ReactElement;
 export interface StreamScreenProps { variant?: 'starting' | 'brb' | 'ending' | 'offline'; avatar?: string; title?: React.ReactNode; subtitle?: React.ReactNode; detail?: React.ReactNode; className?: string }
