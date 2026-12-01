@@ -88,3 +88,11 @@ The React components live in `window.NexxusDrako`. Load React 18, then `componen
 - **Identity:** `Avatar` (pass it the `avatar-ring.png` asset) and `Icon` (the brand icon set, drawn in `currentColor`).
 - **Streaming:** `TwitchPanel` (a 320px panel for the Twitch About section), `LowerThird` (a maroon and gold overlay), `StreamScreen` (1920×1080 starting, BRB, ending and offline scenes) and `StreamAlert` (follow, sub, raid and tip pop-ups). The overlays look the same in either theme.
 - Wherever the components run, load Exo 2 and Orbitron from Google Fonts with the link above.
+
+## AI usage disclosure
+
+This project follows the [0RWX](https://0rwx.com/) framework at level **WRITE (AI:W)**, which 0RWX calls AI collaboration: the AI had read and write access, and I can still read, check and fix every bit of what it made.
+
+I'm Pyra Drake, and this is my design system. I built it and I make the calls on how NDM looks and sounds. Claude (by Anthropic) helped rewrite the docs in the brand voice and synced the values, fonts, icons and imagery from my live sites. Every change Claude made came in as a pull request that I read and merged myself.
+
+I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
