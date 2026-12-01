@@ -15,6 +15,10 @@
 /* Tag */
 .nd-tag { display: inline-block; font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 2px var(--space-2); }
 
+/* Flag: the 1px `line` edge around the Aboriginal and pride flags. An outline, not a border, so the
+   artwork keeps its size. `line` flips with the theme, so the edge shows on black and on white. */
+.nd-flag { display: block; height: 48px; width: auto; outline: 1px solid var(--line); outline-offset: 0; }
+
 /* StatusBadge */
 .nd-status { display: inline-flex; align-items: center; gap: var(--space-1); font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid currentColor; border-radius: var(--radius-sm); padding: 2px var(--space-2); }
 .nd-status .nd-icon { width: 14px; height: 14px; }
