@@ -1,6 +1,6 @@
 # Values and statements
 
-These two statements are part of the brand, not extras. Please use the wording below as written. Don't soften it, cut it shorter than the short forms, or swap in generic boilerplate.
+These three statements are part of the brand, not extras. Please use the wording below as written. Don't soften it, cut it shorter than the short forms, or swap in generic boilerplate.
 
 ## Acknowledgement of Country
 
@@ -67,3 +67,38 @@ Whenever Nexxus Drako Multimedia flies a pride flag, it's the **Intersex-Inclusi
 - Link "Valentino Vecchietti" to the Wikipedia article about Valentino Vecchietti, "Wikimedia Commons" to <https://commons.wikimedia.org/wiki/File:Intersex-inclusive_pride_flag.svg>, and "CC0" to the licence.
 - When the flag turns up on merch, posters, album or book art, or a Pride campaign, credit Valentino Vecchietti by name.
 - Check the flag's published terms before printing it on anything that's for sale.
+
+## AI usage disclosure
+
+Every Nexxus Drako Multimedia project says how much AI went into it, using the [0RWX](https://0rwx.com/) framework. That covers music, novels, games, apps, streams, art, code and this design system. No exceptions, and that includes projects with no AI at all.
+
+Pick the level that's honest for that project:
+
+| Level | Badge | 0RWX calls it | What it means |
+| --- | --- | --- | --- |
+| ZER0 | `AI:0` | Hand made | AI can't read or write the work. |
+| READ | `AI:R` | AI inspired | AI only read it: references, ideas, feedback. |
+| WRITE | `AI:W` | AI collaboration | AI read and wrote parts of it, and I can still read and fix all of it. |
+| EXECUTE | `AI:X` | AI made | AI did most of the making, and my job was to curate it. |
+
+**Long form** (README, website About page, game and app store pages, book copyright pages, album liner notes, press kits):
+
+> This project follows the [0RWX](https://0rwx.com/) framework at level **\<LEVEL\> (AI:\<0, R, W or X\>)**, which 0RWX calls \<what 0RWX calls it\>. \<One or two sentences on what the AI did, naming the model or tool, and what I did.\>
+>
+> I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
+
+For a ZER0 project, the sentence about the AI can just be: "No AI touched this one. It's hand made, start to finish."
+
+**Short form** (email signatures, social bios, stream end cards, merch tags, video descriptions):
+
+> AI usage: 0RWX AI:\<0, R, W or X\> (\<what 0RWX calls it\>).
+
+How I use it:
+
+- Every project gets one, and its level gets decided before it goes public, not after someone asks.
+- Be honest about the level. When I'm unsure between two, I pick the higher one.
+- Name the tools and models that did the work (for example "Claude, by Anthropic"), and credit the people too. If a model did most of the work, the disclosure says so.
+- Don't soften the pro user choice paragraph or cut the last two lines from it.
+- If the AI use changes, update the level everywhere the disclosure appears.
+- Each level has a badge, released by 0RWX into the public domain (CC0). Use the official artwork, not a redraw, and pick the light or dark version to suit the ground.
+- Set it in `body` or `body-sm`, like the other two statements. On websites and in app footers, it goes with them, above the footer logo and copyright line.

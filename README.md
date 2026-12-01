@@ -25,7 +25,7 @@ A few more house rules:
 
 - Nexxus is a dragon. If you need a cheeky word for her, she's a "cryptid", not a "gremlin".
 - Display lines go in uppercase, running text in sentence case. Leave decorative emoji out of brand work.
-- Anything public carries the Acknowledgement of Country and the Queer by design statement, with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. The Aboriginal flag is optional next to the short-form Acknowledgement. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. The exact wording and how to lay it out are in `values.md`.
+- Anything public carries the Acknowledgement of Country, the Queer by design statement and an AI usage disclosure (0RWX), with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. The Aboriginal flag is optional next to the short-form Acknowledgement. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. Every project, including the hand-made ones, needs that AI usage disclosure. The exact wording and how to lay it all out are in `values.md`.
 
 ## Colour
 
@@ -88,3 +88,11 @@ The React components live in `window.NexxusDrako`. Load React 18, then `componen
 - **Identity:** `Avatar` (pass it the `avatar-ring.png` asset) and `Icon` (the brand icon set, drawn in `currentColor`).
 - **Streaming:** `TwitchPanel` (a 320px panel for the Twitch About section), `LowerThird` (a maroon and gold overlay), `StreamScreen` (1920×1080 starting, BRB, ending and offline scenes) and `StreamAlert` (follow, sub, raid and tip pop-ups). The overlays look the same in either theme.
 - Wherever the components run, load Exo 2 and Orbitron from Google Fonts with the link above.
+
+## AI usage disclosure
+
+This project follows the [0RWX](https://0rwx.com/) framework at level **EXECUTE (AI:X)**, which 0RWX calls AI made. Claude (by Anthropic) did most of the making here: the tokens, the components, the docs and the sync from my live sites. My job was to curate it.
+
+I'm Pyra Drake, and this is my brand. I set the direction, chose the colours, fonts, logos and values, and decided what goes in and what gets thrown out. The heavy lifting was Claude's, though, and I'd rather say so than take the credit for it.
+
+I'm neither anti-AI nor pro-AI. I'm pro user choice, and this disclosure is here so you can make yours. If you hate generative AI with the passion of a thousand suns, this project isn't for you. If you're a far-right techbro chud, this project isn't for you either.
