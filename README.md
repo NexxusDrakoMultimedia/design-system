@@ -25,7 +25,7 @@ A few more house rules:
 
 - Nexxus is a dragon. If you need a cheeky word for her, she's a "cryptid", not a "gremlin".
 - Display lines go in uppercase, running text in sentence case. Leave decorative emoji out of brand work.
-- Anything public carries the Acknowledgement of Country and the Queer by design statement, with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. The Aboriginal flag is optional next to the short-form Acknowledgement. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. The exact wording and how to lay it out are in `values.md`.
+- Anything public carries the Acknowledgement of Country, the Queer by design statement and an AI usage disclosure (0RWX), with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. The Aboriginal flag is optional next to the short-form Acknowledgement. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. Every project, including the hand-made ones, needs that AI usage disclosure. The exact wording and how to lay it all out are in `values.md`.
 
 ## Colour
 
