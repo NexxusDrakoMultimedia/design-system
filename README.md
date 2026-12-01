@@ -42,6 +42,7 @@ A few more house rules:
 - The display face is **HK Modular**, which I get through Canva. In Canva, use it for every `display-xl`, `display-l` and `heading` line.
 - Anywhere HK Modular isn't licensed (the web, code, other tools), **Orbitron** from Google Fonts steps in. The `display` stack falls back to it by itself.
 - Body text (`body`, `body-sm`, `label`) is **Exo 2**, which is on Google Fonts and in Canva. Load it together with Orbitron: `https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Orbitron:wght@400;700&display=swap`.
+- Anything monospaced (code, terminals, commands, the `code` style) is **Iosevka Term Slab**, ideally the Nerd Font build (`IosevkaTermSlab Nerd Font Mono`) so prompt and file-type glyphs render. The `mono` stack tries the Nerd Font first, then plain Iosevka Term Slab, then the system monospace. It isn't on Google Fonts, so it only shows up where it's installed locally or self-hosted.
 - The display styles are uppercase with a little extra letter spacing. Keep long passages out of the display face; it's for shouting, not reading.
 - nexxusdrako.au is hand-built on these tokens now, so it loads Orbitron and Exo 2 like everything else and doesn't use Play any more.
 - If you're ever stuck on a site builder that can't load Orbitron or Exo 2, set headings and body text in **Play** (Google Fonts). Everything else stays the same: headings in `accent`, uppercase where the display styles are, and the same colours and contrast. Play is only for platforms that block the brand fonts.
