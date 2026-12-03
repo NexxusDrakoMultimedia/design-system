@@ -16,13 +16,14 @@ This is how Nexxus Drako Multimedia sounds, wherever the words end up.
 
 Real copy that sets the tone:
 
-- "Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades from Brisbane working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer."
+- "Autistic sapphic furry, plural demigirl, VTuber, and creative jack-of-all-trades based in Brisbane, working as a musician, worldbuilder, indie game developer, board game designer, and graphic designer."
 - "She/her, they/them, fae/faer. Transfem, nonbinary, autistic, plural, and proudly queer in most directions."
 - "I make things because I love making things."
 - "This is where the weird little sparks become worlds, games, music, and stories."
 
 A few more house rules:
 
+- I'm based in Brisbane, not from there. I've lived there since 2021. I grew up in the Yarra Valley (Woori Yallock as a kid, Healesville as a teenager) and have deep ties to Albury, where I lived from 21 to 25. Write "based in Brisbane", never "from Brisbane".
 - Nexxus is a dragon. If you need a cheeky word for her, she's a "cryptid", not a "gremlin".
 - Display lines go in uppercase, running text in sentence case. Leave decorative emoji out of brand work.
 - Anything public carries the Acknowledgement of Country, the Queer by design statement and an AI usage disclosure (0RWX), with the Australian Aboriginal flag and the Intersex-Inclusive Progress Pride flag. The Aboriginal flag is optional next to the short-form Acknowledgement. That includes the game and app sites, like kac.nexxusdrako.au, lmaster.nexxusdrako.au and lc.nexxusdrako.au. Every project, including the hand-made ones, needs that AI usage disclosure. The exact wording and how to lay it all out are in `values.md`.
