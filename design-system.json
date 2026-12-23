@@ -582,6 +582,77 @@
           "type": "image/svg+xml"
         }
       }
+    },
+    "Mascots": {
+      "name": "Mascots",
+      "tile": "m",
+      "order": [
+        "lilith-front.png",
+        "lilith-wave.png",
+        "kazumi-front.png",
+        "kazumi-wave.png",
+        "aesterath-front.png",
+        "aesterath-welcome.png",
+        "vega-front.png",
+        "vega-salute.png",
+        "lineup.png"
+      ],
+      "files": {
+        "lilith-front.png": {
+          "name": "lilith-front.png",
+          "blob": "3a78034f5e7f965cf51f9139d58dc964",
+          "size": 595473,
+          "type": "image/png"
+        },
+        "lilith-wave.png": {
+          "name": "lilith-wave.png",
+          "blob": "01212dd1b1ef526265cf741edbeaeae6",
+          "size": 654565,
+          "type": "image/png"
+        },
+        "kazumi-front.png": {
+          "name": "kazumi-front.png",
+          "blob": "368d47449d2023717859b19fc6952317",
+          "size": 465125,
+          "type": "image/png"
+        },
+        "kazumi-wave.png": {
+          "name": "kazumi-wave.png",
+          "blob": "d3512e41cb5feafff75d7598fcaec291",
+          "size": 432254,
+          "type": "image/png"
+        },
+        "aesterath-front.png": {
+          "name": "aesterath-front.png",
+          "blob": "c8d4039c3a725ac85eb59a813ee8d764",
+          "size": 343486,
+          "type": "image/png"
+        },
+        "aesterath-welcome.png": {
+          "name": "aesterath-welcome.png",
+          "blob": "474bf47075076ca4cbe5f33bf9cc2de1",
+          "size": 347962,
+          "type": "image/png"
+        },
+        "vega-front.png": {
+          "name": "vega-front.png",
+          "blob": "5d5275d8b66cfe63cdbb8c7591469ca4",
+          "size": 362145,
+          "type": "image/png"
+        },
+        "vega-salute.png": {
+          "name": "vega-salute.png",
+          "blob": "ba6278b0a1d9f1f8b3aab5750f969689",
+          "size": 381972,
+          "type": "image/png"
+        },
+        "lineup.png": {
+          "name": "lineup.png",
+          "blob": "341d4b55a53b68b4fab514cc52ba04a8",
+          "size": 1291417,
+          "type": "image/png"
+        }
+      }
     }
   },
   "blobs": {},
@@ -600,14 +671,15 @@
     "Banners",
     "Pattern",
     "Art",
+    "Mascots",
     "QR",
     "0RWX"
   ],
   "lastChange": {
     "by": "Nexxus",
-    "at": "2026-12-01T12:58:00Z",
+    "at": "2026-12-23T09:15:00Z",
     "via": "Claude Code",
-    "note": "Added the 0RWX badge group, a badge section in values.md, and the AI usage disclosure as the third footer statement"
+    "note": "Added the Mascots group (Kazumi, Æsterath, Vega and Lilith) and the secondary mascot rules"
   },
   "layout": "files",
   "libraries": [
