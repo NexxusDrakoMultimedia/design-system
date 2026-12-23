@@ -9,6 +9,8 @@ The secondary mascots: Kazumi, Æsterath, Vega and Lilith. Nexxus is still the m
 
 `lineup.png` (2000×1167, solid grey ground) shows everyone's look side by side. From left to right: Kazumi, Æsterath, Nexxus, Vega and Lilith. It's a reference sheet, so don't publish it as finished art. Kazumi is in an alternate black and gold outfit there; the dark red dress is the main one.
 
+Kazumi, Æsterath, Vega and Lilith were made in VRoid Studio and wear its default clothing. Some of Nexxus's outfit is the exception.
+
 - **Lilith is the main mascot for Vyvræl Chess.** Kazumi, Æsterath and Vega are supporting cast, for projects that suit them.
 - None of them stand in for Nexxus on logos, the avatar ring, banners or anything studio-wide.
 - The eight character files have transparent grounds and no floor shadow. Put them on a flat ground from the table, or on the low-poly pattern if the outline stays clear.
