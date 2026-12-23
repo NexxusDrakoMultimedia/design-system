@@ -67,10 +67,14 @@ There are three lockups, all built the same way: the avatar ring on the left and
 
 ## Imagery
 
-- Nexxus's character art is the only mascot imagery.
+- Nexxus is the main mascot, and the only one in the logos, the avatar ring and studio-wide material.
   - Most of the time, use the full-colour render inside the ring.
   - For square profile and social images where the ring would be too small, use `nexxus-render-lowpoly.png` (the full-colour render over the low-poly pattern).
   - For print, stickers and one-colour jobs, use `nexxus-mono-art.png` (the black-and-white manga version).
+- There are four secondary mascots, all in the Mascots group: **Kazumi**, **Æsterath**, **Vega** and **Lilith**.
+  - Lilith is the main mascot for Vyvræl Chess. The other three are supporting cast, for projects that suit them.
+  - They don't replace Nexxus, and their outfit colours aren't brand colours. Don't recolour them or change their outfits.
+  - Pick a ground that keeps the outline clear. The group's README lists the best ones for each mascot.
 - The branded QR code (QR group) goes to https://nexxusdrako.au: maroon dots on gold, with Nexxus in a maroon circle in the middle. It's made for business cards, posters, stream end cards and merch tags. Print it at least 2cm wide, leave a gold border around it, and don't recolour, redraw or crop it. Scan every print proof with a phone before it goes off.
 - The low-poly gold pattern (Pattern group) is the one background texture. Run it full-bleed behind social graphics, stream scenes and thumbnails. Text doesn't go straight onto it: drop a solid `maroon` or `gold` panel on top and set the text on that.
 
